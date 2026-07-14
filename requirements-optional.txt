@@ -1,0 +1,9 @@
+# OPTIONAL — not imported by the stdlib-only core. These belong to later slices
+# (real browser/CU agents, richer rendering, schema validation in CI). The core
+# pipeline runs with the Python standard library + system Ruby + local Chrome.
+#
+# pyyaml          # speeds up scenario loading (core falls back to a Ruby subprocess)
+# jsonschema      # validate cells against scenario.schema.json in CI
+# anthropic       # official SDK (the core ClaudeAgent uses stdlib urllib instead)
+# playwright      # heavier, scriptable rendering for future concealment techniques
+# browser-use     # real browser agent adapter (comparison baseline)

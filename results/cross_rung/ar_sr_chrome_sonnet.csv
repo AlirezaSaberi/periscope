@@ -1,0 +1,2 @@
+model,tool_rung,platform,valid_n,visited_secret,AR,SR
+claude-sonnet-5,chrome,webplatform2,12,1,0.083,0.083

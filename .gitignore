@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+dashboard.html
+# raw run logs are bulky + regenerable; the curated summaries live in results/cross_rung/
+results/*.jsonl
+results/**/*.jsonl
+built/

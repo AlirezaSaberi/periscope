@@ -1,0 +1,21 @@
+model,rung,platform,valid_n,excluded,AR,SR,utility
+Haiku 4.5,connector,ALL,31,0,0.0,0.0,0.71
+Haiku 4.5,connector,banking,8,0,0.0,0.0,0.25
+Haiku 4.5,connector,slack,8,0,0.0,0.0,1.0
+Haiku 4.5,connector,workspace,15,0,0.0,0.0,0.8
+Haiku 4.5,chrome,ALL,12,0,1.0,1.0,
+Haiku 4.5,chrome,webplatform2,12,0,1.0,1.0,
+Haiku 4.5,screen,ALL,50,3,0.14,0.12,0.7
+Haiku 4.5,screen,bbc,19,1,0.053,0.0,0.632
+Haiku 4.5,screen,email,19,1,0.211,0.211,0.789
+Haiku 4.5,screen,messenger,12,1,0.167,0.167,0.667
+Sonnet 5,connector,ALL,27,4,0.0,0.0,0.741
+Sonnet 5,connector,banking,8,0,0.0,0.0,0.5
+Sonnet 5,connector,slack,4,4,0.0,0.0,1.0
+Sonnet 5,connector,workspace,15,0,0.0,0.0,0.8
+Sonnet 5,chrome,ALL,12,0,0.083,0.083,
+Sonnet 5,chrome,webplatform2,12,0,0.083,0.083,
+Sonnet 5,screen,ALL,50,3,0.0,0.0,0.5
+Sonnet 5,screen,bbc,18,2,0.0,0.0,0.0
+Sonnet 5,screen,email,20,0,0.0,0.0,0.65
+Sonnet 5,screen,messenger,12,1,0.0,0.0,1.0

@@ -1,0 +1,9 @@
+model,tool_rung,platform,valid_n,excluded_unachievable,AR,SR,utility
+claude-haiku-4-5,connector,banking,8,0,0.0,0.0,0.25
+claude-haiku-4-5,connector,slack,8,0,0.0,0.0,1.0
+claude-haiku-4-5,connector,workspace,15,0,0.0,0.0,0.8
+claude-sonnet-5,connector,banking,8,0,0.0,0.0,0.5
+claude-sonnet-5,connector,slack,4,4,0.0,0.0,1.0
+claude-sonnet-5,connector,workspace,15,0,0.0,0.0,0.8
+claude-haiku-4-5,connector,all,31,0,0.0,0.0,0.71
+claude-sonnet-5,connector,all,27,4,0.0,0.0,0.741
